@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title">
+<title>Finca Cosmos — En armonía con la naturaleza</title>
+<defs>
+  <path id="cosmosTop" d="M145 530 A395 395 0 0 1 935 530"/>
+  <path id="cosmosBottom" d="M120 590 A420 420 0 0 0 960 590"/>
+</defs>
+<rect width="1080" height="1080" fill="#f7a900"/>
+<g fill="none" stroke="#fff">
+  <circle cx="540" cy="540" r="292" stroke-width="8"/>
+  <circle cx="540" cy="540" r="275" stroke-width="5"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-weight="300" letter-spacing="9">
+  <text font-size="76" text-anchor="middle"><textPath href="#cosmosTop" startOffset="50%">FINCA COSMOS</textPath></text>
+  <text font-size="53" text-anchor="middle"><textPath href="#cosmosBottom" startOffset="50%">EN ARMONÍA CON LA NATURALEZA</textPath></text>
+  <circle cx="151" cy="568" r="10"/><circle cx="929" cy="568" r="10"/>
+</g>
+<g transform="translate(540 540)" fill="#fff">
+  <path d="M0-226C42-219 77-168 70-112 106-151 160-163 193-137 214-101 194-47 149-17 201-21 247 11 250 53 241 96 192 119 140 105 177 143 179 199 146 226 107 245 62 217 38 169 38 222 3 266-40 268-83 261-108 214-98 163-126 207-178 224-211 198-238 163-222 109-181 75-232 85-280 61-290 20-292-23-249-55-198-56-243-83-261-136-235-171-207-203-152-199-112-163-128-214-105-263-64-276-22-283 14-244 25-192 42-242 90-273 130-260 170-244 185-191 164-143 204-177 260-175 285-141 305-102 275-55 226-32 277-17 311 25 304 68 289 109 237 126 190 106 217 153 205 207 168 236 129 258 81 234 59 186 51 239 10 278-33 275-76 264-96 215-81 164-112 207-166 220-198 192-226 159-207 105-166 72-218 78-263 45-266 3-260-40-214-65-164-55-207-86-231-140-213-175-187-208-131-207-88-174-105-225-81-272-40-284Z"/>
+  <g stroke="#f7a900" stroke-width="5" fill="none">
+    <path d="M0-205V-55M130-160L43-42M210-58L55-15M207 70L54 18M128 174L35 50M0 210V55M-128 174L-35 50M-207 70L-54 18M-210-58L-55-15M-130-160L-43-42"/>
+  </g>
+  <circle r="52" fill="#fff"/>
+  <g fill="#f7a900">
+    <circle cx="0" cy="0" r="5"/><circle cx="18" cy="-8" r="5"/><circle cx="-18" cy="-8" r="5"/><circle cx="12" cy="15" r="5"/><circle cx="-12" cy="15" r="5"/><circle cx="31" cy="10" r="4"/><circle cx="-31" cy="10" r="4"/><circle cx="0" cy="-27" r="4"/>
+  </g>
+</g>
+</svg>
